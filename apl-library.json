@@ -3,7 +3,7 @@
  "package": "oxius",
  "version": "1.0.0",
  "title": "مكتبة oxius للغة APL",
- "description": "مكتبة oxius للغة APL. كلمات عربية للغة APL تلف حزمة oxius.",
+ "description": "غلاف غير متزامن على نمط FastAPI بأسماء عربية: العميل والتخزين المؤقت والاستجابات.",
  "entry": "oxius_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
